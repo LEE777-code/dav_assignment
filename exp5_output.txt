@@ -1,0 +1,47 @@
+===== Dataset Preview =====
+   CustomerID  AnnualIncome_k  SpendingScore
+0           1              15             39
+1           2              16             81
+2           3              17              6
+3           4              18             77
+4           5              19             40
+
+===== Elbow Method Inertia Values =====
+k=1: inertia=60.00
+k=2: inertia=34.94
+k=3: inertia=22.11
+k=4: inertia=11.05
+k=5: inertia=2.83
+k=6: inertia=1.13
+k=7: inertia=0.83
+
+===== Final Model (k=3) =====
+Silhouette Score: 0.5247
+
+===== Cluster Centers (original scale) =====
+   AnnualIncome_k  SpendingScore
+0       19.500000      49.400000
+1       74.666667      63.266667
+2       94.000000      12.600000
+
+===== Cluster Sizes =====
+Cluster
+0    10
+1    15
+2     5
+Name: count, dtype: int64
+
+===== Sample of Clustered Data =====
+   CustomerID  AnnualIncome_k  SpendingScore  Cluster
+0           1              15             39        0
+1           2              16             81        0
+2           3              17              6        0
+3           4              18             77        0
+4           5              19             40        0
+5           6              20             76        0
+6           7              21              6        0
+7           8              22             94        0
+8           9              23              3        0
+9          10              24             72        0
+
+Clustered dataset saved to: ../input_output/customers_data_clustered.csv
