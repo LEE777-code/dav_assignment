@@ -1,0 +1,96 @@
+EXPERIMENT 3D - COMPARISON OF UCI-COMPATIBLE AND PIMA RESULTS
+                dataset   category                      measure                  feature        value
+UCI-compatible diabetes univariate                         mean                  Glucose   121.686763
+UCI-compatible diabetes univariate                       median                  Glucose   117.000000
+UCI-compatible diabetes univariate                     variance                  Glucose   932.425376
+UCI-compatible diabetes univariate           standard_deviation                  Glucose    30.535641
+UCI-compatible diabetes univariate                     skewness                  Glucose     0.530989
+UCI-compatible diabetes univariate                     kurtosis                  Glucose    -0.277040
+UCI-compatible diabetes univariate                         mean            BloodPressure    72.405184
+UCI-compatible diabetes univariate                       median            BloodPressure    72.000000
+UCI-compatible diabetes univariate                     variance            BloodPressure   153.317842
+UCI-compatible diabetes univariate           standard_deviation            BloodPressure    12.382158
+UCI-compatible diabetes univariate                     skewness            BloodPressure     0.134153
+UCI-compatible diabetes univariate                     kurtosis            BloodPressure     0.911158
+UCI-compatible diabetes univariate                         mean            SkinThickness    29.153420
+UCI-compatible diabetes univariate                       median            SkinThickness    29.000000
+UCI-compatible diabetes univariate                     variance            SkinThickness   109.767160
+UCI-compatible diabetes univariate           standard_deviation            SkinThickness    10.476982
+UCI-compatible diabetes univariate                     skewness            SkinThickness     0.690619
+UCI-compatible diabetes univariate                     kurtosis            SkinThickness     2.935491
+UCI-compatible diabetes univariate                         mean                  Insulin   155.548223
+UCI-compatible diabetes univariate                       median                  Insulin   125.000000
+UCI-compatible diabetes univariate                     variance                  Insulin 14107.703775
+UCI-compatible diabetes univariate           standard_deviation                  Insulin   118.775855
+UCI-compatible diabetes univariate                     skewness                  Insulin     2.166464
+UCI-compatible diabetes univariate                     kurtosis                  Insulin     6.370522
+UCI-compatible diabetes univariate                         mean                      BMI    32.457464
+UCI-compatible diabetes univariate                       median                      BMI    32.300000
+UCI-compatible diabetes univariate                     variance                      BMI    47.955463
+UCI-compatible diabetes univariate           standard_deviation                      BMI     6.924988
+UCI-compatible diabetes univariate                     skewness                      BMI     0.593970
+UCI-compatible diabetes univariate                     kurtosis                      BMI     0.863379
+UCI-compatible diabetes univariate                         mean DiabetesPedigreeFunction     0.471876
+UCI-compatible diabetes univariate                       median DiabetesPedigreeFunction     0.372500
+UCI-compatible diabetes univariate                     variance DiabetesPedigreeFunction     0.109779
+UCI-compatible diabetes univariate           standard_deviation DiabetesPedigreeFunction     0.331329
+UCI-compatible diabetes univariate                     skewness DiabetesPedigreeFunction     1.919911
+UCI-compatible diabetes univariate                     kurtosis DiabetesPedigreeFunction     5.594954
+UCI-compatible diabetes univariate                         mean                      Age    33.240885
+UCI-compatible diabetes univariate                       median                      Age    29.000000
+UCI-compatible diabetes univariate                     variance                      Age   138.303046
+UCI-compatible diabetes univariate           standard_deviation                      Age    11.760232
+UCI-compatible diabetes univariate                     skewness                      Age     1.129597
+UCI-compatible diabetes univariate                     kurtosis                      Age     0.643159
+           Pima Indians univariate                         mean                  Glucose   121.686763
+           Pima Indians univariate                       median                  Glucose   117.000000
+           Pima Indians univariate                     variance                  Glucose   932.425376
+           Pima Indians univariate           standard_deviation                  Glucose    30.535641
+           Pima Indians univariate                     skewness                  Glucose     0.530989
+           Pima Indians univariate                     kurtosis                  Glucose    -0.277040
+           Pima Indians univariate                         mean            BloodPressure    72.405184
+           Pima Indians univariate                       median            BloodPressure    72.000000
+           Pima Indians univariate                     variance            BloodPressure   153.317842
+           Pima Indians univariate           standard_deviation            BloodPressure    12.382158
+           Pima Indians univariate                     skewness            BloodPressure     0.134153
+           Pima Indians univariate                     kurtosis            BloodPressure     0.911158
+           Pima Indians univariate                         mean            SkinThickness    29.153420
+           Pima Indians univariate                       median            SkinThickness    29.000000
+           Pima Indians univariate                     variance            SkinThickness   109.767160
+           Pima Indians univariate           standard_deviation            SkinThickness    10.476982
+           Pima Indians univariate                     skewness            SkinThickness     0.690619
+           Pima Indians univariate                     kurtosis            SkinThickness     2.935491
+           Pima Indians univariate                         mean                  Insulin   155.548223
+           Pima Indians univariate                       median                  Insulin   125.000000
+           Pima Indians univariate                     variance                  Insulin 14107.703775
+           Pima Indians univariate           standard_deviation                  Insulin   118.775855
+           Pima Indians univariate                     skewness                  Insulin     2.166464
+           Pima Indians univariate                     kurtosis                  Insulin     6.370522
+           Pima Indians univariate                         mean                      BMI    32.457464
+           Pima Indians univariate                       median                      BMI    32.300000
+           Pima Indians univariate                     variance                      BMI    47.955463
+           Pima Indians univariate           standard_deviation                      BMI     6.924988
+           Pima Indians univariate                     skewness                      BMI     0.593970
+           Pima Indians univariate                     kurtosis                      BMI     0.863379
+           Pima Indians univariate                         mean DiabetesPedigreeFunction     0.471876
+           Pima Indians univariate                       median DiabetesPedigreeFunction     0.372500
+           Pima Indians univariate                     variance DiabetesPedigreeFunction     0.109779
+           Pima Indians univariate           standard_deviation DiabetesPedigreeFunction     0.331329
+           Pima Indians univariate                     skewness DiabetesPedigreeFunction     1.919911
+           Pima Indians univariate                     kurtosis DiabetesPedigreeFunction     5.594954
+           Pima Indians univariate                         mean                      Age    33.240885
+           Pima Indians univariate                       median                      Age    29.000000
+           Pima Indians univariate                     variance                      Age   138.303046
+           Pima Indians univariate           standard_deviation                      Age    11.760232
+           Pima Indians univariate                     skewness                      Age     1.129597
+           Pima Indians univariate                     kurtosis                      Age     0.643159
+UCI-compatible diabetes regression         linear_regression_r2                              0.042933
+UCI-compatible diabetes regression logistic_regression_accuracy                              0.822785
+           Pima Indians regression         linear_regression_r2                              0.042933
+           Pima Indians regression logistic_regression_accuracy                              0.822785
+UCI-compatible diabetes regression       multiple_regression_r2                      BMI     0.073432
+           Pima Indians regression       multiple_regression_r2                      BMI     0.073432
+
+Generated: comparison_table.csv, univariate_comparison.png, regression_comparison.png
+Interpretation: the two files are two public Pima-schema source mirrors; they should not be interpreted as independent populations. Differences, if present, reflect source-file/version handling.
+Result: the requested univariate, bivariate, and multiple-regression comparison was generated from executed results.

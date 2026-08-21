@@ -1,0 +1,5 @@
+EXPERIMENT 3C - MULTIPLE REGRESSION ANALYSIS
+UCI-compatible diabetes: R2=0.073432; rows=724; coefficients=[0.04496935457729374, 0.1649627772755542, -0.08060977979322209]; intercept=17.720355
+Pima Indians: R2=0.073432; rows=724; coefficients=[0.04496935457729374, 0.1649627772755542, -0.08060977979322209]; intercept=17.720355
+
+Result: BMI was predicted from Glucose, BloodPressure, and Age using a train/test split and evaluated with R2.
