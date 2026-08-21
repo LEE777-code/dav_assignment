@@ -5,8 +5,6 @@ Objective: Segment customers into clusters based on Annual Income and
 Spending Score using K-Means clustering; determine the optimal number of
 clusters using the Elbow Method; visualize the clusters.
 
-Author: Abijith U
-Reg No : 24CS0021
 """
 
 import pandas as pd
