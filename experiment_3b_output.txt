@@ -1,0 +1,7 @@
+EXPERIMENT 3B - BIVARIATE LINEAR AND LOGISTIC REGRESSION
+UCI-compatible diabetes linear regression BMI from Glucose: R2=0.042933, coefficient=0.054687, intercept=25.856083
+UCI-compatible diabetes logistic regression diabetes prediction: accuracy=0.822785, n_test=79
+Pima Indians linear regression BMI from Glucose: R2=0.042933, coefficient=0.054687, intercept=25.856083
+Pima Indians logistic regression diabetes prediction: accuracy=0.822785, n_test=79
+
+Result: Glucose-to-BMI linear regression was evaluated with R2 and diabetes logistic regression with accuracy for both datasets.
