@@ -1,0 +1,11 @@
+EXPERIMENT 4B - HYPOTHESIS TESTING: Z-TEST
+Null Hypothesis (H0): Mean Glucose level = 100
+Alternative Hypothesis (H1): Mean Glucose level != 100
+Significance level: 0.05
+n=763, sample mean=121.6868, sample std=30.5356
+Z-statistic: 19.6178
+P-value: 0.0000
+Decision: Reject the null hypothesis.
+
+Generated: ztest_results.csv
+Result: the Z-test shows that the mean Glucose level in the UCI Diabetes dataset is significantly different from 100, since the p-value is less than 0.05.

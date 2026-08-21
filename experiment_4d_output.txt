@@ -1,0 +1,13 @@
+EXPERIMENT 4D - ANOVA
+One-way ANOVA comparing UCI-compatible diabetes vs Pima Indians diabetes group means.
+Decision rule: p < 0.05 significant difference; p >= 0.05 no significant difference.
+
+Variable           F-statistic       P-value  Decision
+Glucose               0.000000      1.000000  No significant difference
+BloodPressure         0.000000      1.000000  No significant difference
+BMI                   0.000000      1.000000  No significant difference
+
+Generated: anova_results.csv
+Note: with two groups, one-way ANOVA is equivalent to the independent T-test from Experiment 4C (F = t^2, same p-value). The bundled files are identical Pima-schema mirrors, so F = 0 and p = 1.
+Completed lab-manual sample table (F = t^2 from the printed T-statistics): Glucose 0.023444 / 0.878465, BloodPressure 0.107224 / 0.743675, BMI 2.018658 / 0.156973.
+Result: one-way ANOVA was performed for Glucose, Blood Pressure, and BMI. All p-values are greater than 0.05, indicating no statistically significant difference between the two files.

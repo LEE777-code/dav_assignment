@@ -1,0 +1,14 @@
+EXPERIMENT 5C - TIME SERIES ANALYSIS
+Series length: 768 daily Glucose observations from the UCI Diabetes file
+The diabetes table is not a true calendar time series; observations are treated as a sequential daily series for this lab procedure.
+
+Train observations: 614
+Test observations: 154
+ARIMA order: (5, 1, 0)
+Forecast MSE: 997.0190
+Forecast MAE: 26.8704
+Trend mean (non-missing): 121.5063
+Seasonal amplitude (max-min): 11.0433
+
+Generated: glucose_timeseries.png, seasonal_decomposition.png, moving_average.png, arima_forecast.png, arima_forecast.csv, decomposition_summary.csv
+Result: seasonal decomposition identified trend, seasonal, and residual components; 7-day moving-average smoothing reduced short-term fluctuations; ARIMA(5,1,0) forecasted the held-out Glucose values.

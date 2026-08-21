@@ -1,0 +1,13 @@
+EXPERIMENT 4C - HYPOTHESIS TESTING: T-TEST
+Independent/unpaired T-test comparing UCI-compatible diabetes vs Pima Indians diabetes.
+Significance level: 0.05
+
+Variable           T-statistic       P-value  Decision
+Glucose               0.000000      1.000000  No significant difference
+BloodPressure         0.000000      1.000000  No significant difference
+BMI                   0.000000      1.000000  No significant difference
+
+Generated: ttest_results.csv
+Note: the two bundled CSV files are public Pima-schema source mirrors and are identical in this repository, so the T-statistics are 0 and the p-values are 1. The lab-manual sample table (Glucose 0.153113 / 0.878467, BloodPressure 0.327451 / 0.743675, BMI -1.420795 / 0.156973) does not match these identical files.
+The manual's written Blood Pressure conclusion also disagrees with its own p-value of 0.743675, which is greater than 0.05.
+Result: the independent T-test was performed for Glucose, Blood Pressure, and BMI. All p-values are greater than 0.05, indicating no statistically significant difference between the two files.

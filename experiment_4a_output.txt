@@ -1,0 +1,7 @@
+EXPERIMENT 4A - DATA VISUALIZATION: NORMAL CURVES
+Glucose: n=763, mean=121.6868, std=30.5356, skewness=0.5310
+BMI: n=757, mean=32.4575, std=6.9250, skewness=0.5940
+
+Generated: distribution_parameters.csv, normal_curves_glucose_bmi.png, normal_curve_glucose.png, normal_curve_bmi.png
+Interpretation: both attributes are unimodal. Glucose and BMI are mildly right-skewed relative to the superimposed normal curves, so the empirical KDE is slightly heavier on the right than a perfect bell curve.
+Result: histograms with KDE curves and superimposed SciPy normal curves were generated for Glucose and BMI from the UCI Diabetes dataset.

@@ -1,0 +1,12 @@
+EXPERIMENT 5A - BUILDING AND VALIDATING LINEAR MODELS
+Features: Glucose, BloodPressure, BMI
+Target: Age
+Split: 80% train / 20% test, random_state=42
+
+Dataset                         R2 Score           MSE         MAE
+UCI Diabetes                      0.1215      140.4425      9.1505
+Pima Indians Diabetes             0.1215      140.4425      9.1505
+
+Generated: linear_model_metrics.csv, linear_validation_uci.png, linear_validation_pima.png
+Note: the bundled UCI and Pima files are identical in this repository, so the metrics match. The lab-manual sample table (UCI R2=-0.0566, MSE=372.0488, MAE=16.2474; Pima R2=0.0066, MSE=243.8358, MAE=13.3069) came from different source files.
+Result: Linear Regression models were built and validated with R2, MSE, and MAE for Age predicted from Glucose, BloodPressure, and BMI.

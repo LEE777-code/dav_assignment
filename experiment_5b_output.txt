@@ -1,0 +1,14 @@
+EXPERIMENT 5B - BUILDING AND VALIDATING LOGISTIC MODELS
+Features: Glucose, BloodPressure, BMI
+Target: Outcome (0 = no diabetes, 1 = diabetes)
+Split: 80% train / 20% test, stratified, random_state=42
+
+Dataset                   Accuracy   Precision      Recall    F1 Score
+UCI Diabetes                0.7208      0.6170      0.5370      0.5743
+Confusion matrix (UCI Diabetes): [[82, 18], [25, 29]]
+Pima Indians                0.7208      0.6170      0.5370      0.5743
+Confusion matrix (Pima Indians): [[82, 18], [25, 29]]
+
+Generated: logistic_model_metrics.csv, confusion_matrix_uci.png, confusion_matrix_pima.png
+Note: the bundled UCI and Pima files are identical, so classification metrics match. The lab-manual sample table (UCI 0.3000/0.3333/0.0769/0.1250; Pima 0.4000/0.4444/0.3636/0.4000) does not match these full 768-row files and a standard 80/20 split.
+Result: Logistic Regression models were trained to predict diabetes Outcome and evaluated with accuracy, precision, recall, F1-score, and confusion matrices.
