@@ -5,8 +5,6 @@ Objective: Classify flower species based on petal/sepal measurements
 using KNN and Decision Tree classifiers; compare accuracy and plot the
 confusion matrix.
 
-Author: Abijith U
-Reg No : 24CS0021
 """
 
 import pandas as pd
